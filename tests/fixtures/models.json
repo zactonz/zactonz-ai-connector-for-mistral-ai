@@ -1,0 +1,289 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "mistral-large-4",
+      "object": "model",
+      "created": 1791244800,
+      "owned_by": "mistralai",
+      "name": "Mistral Large 4",
+      "description": "A state-of-the-art, open-weight, general-purpose multimodal model.",
+      "max_context_length": 1000000,
+      "aliases": ["mistral-large-latest"],
+      "default_model_temperature": 0.3,
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": true,
+        "reasoning": false
+      }
+    },
+    {
+      "id": "mistral-medium-3-5",
+      "object": "model",
+      "created": 1777248000,
+      "owned_by": "mistralai",
+      "name": "Mistral Medium 3.5",
+      "description": "Frontier-class multimodal model optimized for agentic and coding use cases.",
+      "max_context_length": 256000,
+      "aliases": ["mistral-medium-latest", "mistral-medium-3"],
+      "default_model_temperature": 0.3,
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": true,
+        "reasoning": true
+      }
+    },
+    {
+      "id": "mistral-small-2603",
+      "object": "model",
+      "created": 1773619200,
+      "owned_by": "mistralai",
+      "name": "Mistral Small 4",
+      "description": "Hybrid model unifying instruct, reasoning, and coding in a single efficient model.",
+      "max_context_length": 256000,
+      "aliases": ["mistral-small-latest"],
+      "default_model_temperature": 0.3,
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": true,
+        "reasoning": true
+      }
+    },
+    {
+      "id": "ministral-8b-2512",
+      "object": "model",
+      "created": 1764633600,
+      "owned_by": "mistralai",
+      "name": "Ministral 3 8B",
+      "description": "A powerful and efficient model offering best-in-class text and vision capabilities.",
+      "max_context_length": 256000,
+      "aliases": ["ministral-8b-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": true,
+        "reasoning": false
+      }
+    },
+    {
+      "id": "codestral-2508",
+      "object": "model",
+      "created": 1753833600,
+      "owned_by": "mistralai",
+      "name": "Codestral",
+      "description": "Cutting-edge language model for code completion.",
+      "max_context_length": 128000,
+      "aliases": ["codestral-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": true,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": false,
+        "reasoning": false
+      }
+    },
+    {
+      "id": "voxtral-small-2507",
+      "object": "model",
+      "created": 1752537600,
+      "owned_by": "mistralai",
+      "name": "Voxtral Small",
+      "description": "Audio input capabilities for instruct use cases.",
+      "max_context_length": 32000,
+      "aliases": ["voxtral-small-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": false,
+        "reasoning": false,
+        "audio": true
+      }
+    },
+    {
+      "id": "zai-glm-5-3",
+      "object": "model",
+      "created": 1789430400,
+      "owned_by": "zai",
+      "name": "Z.ai GLM 5.3",
+      "description": "A third-party open weight text model from Z.ai with a 1M-token context window.",
+      "max_context_length": 1000000,
+      "aliases": ["zai-glm-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": false,
+        "reasoning": false
+      }
+    },
+    {
+      "id": "zai-glm-5-2",
+      "object": "model",
+      "created": 1781568000,
+      "owned_by": "zai",
+      "name": "Z.ai GLM 5.2",
+      "description": "A third-party open weight text model from Z.ai.",
+      "max_context_length": 200000,
+      "aliases": [],
+      "deprecation": "2026-09-29",
+      "deprecation_replacement_model": "zai-glm-5-3",
+      "type": "base",
+      "capabilities": {
+        "completion_chat": true,
+        "completion_fim": false,
+        "function_calling": true,
+        "fine_tuning": false,
+        "vision": false,
+        "reasoning": false
+      }
+    },
+    {
+      "id": "mistral-embed-2312",
+      "object": "model",
+      "created": 1702252800,
+      "owned_by": "mistralai",
+      "name": "Mistral Embed",
+      "description": "State-of-the-art semantic model for extracting text representations.",
+      "max_context_length": 8192,
+      "aliases": ["mistral-embed"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": false,
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "vision": false
+      }
+    },
+    {
+      "id": "codestral-embed-2505",
+      "object": "model",
+      "created": 1748390400,
+      "owned_by": "mistralai",
+      "name": "Codestral Embed",
+      "description": "State-of-the-art semantic model for extracting representations of code.",
+      "max_context_length": 8192,
+      "aliases": ["codestral-embed"],
+      "type": "base",
+      "capabilities": {
+        "completion_chat": false,
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "vision": false
+      }
+    },
+    {
+      "id": "mistral-ocr-4-1",
+      "object": "model",
+      "created": 1790035200,
+      "owned_by": "mistralai",
+      "name": "OCR 4.1",
+      "description": "OCR service with paragraph-level bounding boxes and structural block labels.",
+      "max_context_length": 32000,
+      "aliases": ["mistral-ocr-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "ocr": true
+      }
+    },
+    {
+      "id": "mistral-moderation-2603",
+      "object": "model",
+      "created": 1772323200,
+      "owned_by": "mistralai",
+      "name": "Mistral Moderation 2",
+      "description": "Moderation model with jailbreaking detection.",
+      "max_context_length": 128000,
+      "aliases": ["mistral-moderation-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "moderation": true,
+        "classification": true
+      }
+    },
+    {
+      "id": "shieldstral-1-0",
+      "object": "model",
+      "created": 1789862400,
+      "owned_by": "mistralai",
+      "name": "Shieldstral 1.0",
+      "description": "Compact multimodal moderation model for text and image safety classification.",
+      "max_context_length": 32000,
+      "aliases": ["shieldstral-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "vision": true,
+        "classification": true,
+        "moderation": true
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-2602",
+      "object": "model",
+      "created": 1770336000,
+      "owned_by": "mistralai",
+      "name": "Voxtral Mini Transcribe 2",
+      "description": "Audio input model optimized for transcription purposes.",
+      "max_context_length": 32000,
+      "aliases": ["voxtral-mini-transcribe-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "audio": true,
+        "audio_transcription": true
+      }
+    },
+    {
+      "id": "voxtral-tts-2603",
+      "object": "model",
+      "created": 1772928000,
+      "owned_by": "mistralai",
+      "name": "Voxtral TTS",
+      "description": "Text-to-speech with zero-shot voice cloning and multilingual support.",
+      "max_context_length": 32000,
+      "aliases": ["voxtral-tts-latest"],
+      "type": "base",
+      "capabilities": {
+        "completion_fim": false,
+        "function_calling": false,
+        "fine_tuning": false,
+        "audio": true,
+        "audio_speech": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "mistral-large-4": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema", "inputModalities"],
+    "features": { "text": true, "vision": true, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 1000000
+  },
+  "mistral-medium-3-5": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema", "inputModalities"],
+    "features": { "text": true, "vision": true, "tools": true, "structured": true, "reasoning": true, "embedding": false, "image": false },
+    "contextLength": 256000
+  },
+  "mistral-small-2603": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema", "inputModalities"],
+    "features": { "text": true, "vision": true, "tools": true, "structured": true, "reasoning": true, "embedding": false, "image": false },
+    "contextLength": 256000
+  },
+  "ministral-8b-2512": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema", "inputModalities"],
+    "features": { "text": true, "vision": true, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 256000
+  },
+  "codestral-2508": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema"],
+    "features": { "text": true, "vision": false, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 128000
+  },
+  "voxtral-small-2507": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema"],
+    "features": { "text": true, "vision": false, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 32000
+  },
+  "zai-glm-5-3": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema"],
+    "features": { "text": true, "vision": false, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 1000000
+  },
+  "zai-glm-5-2": {
+    "capabilities": ["text_generation", "chat_history"],
+    "options": ["functionDeclarations", "outputSchema"],
+    "features": { "text": true, "vision": false, "tools": true, "structured": true, "reasoning": false, "embedding": false, "image": false },
+    "contextLength": 200000
+  },
+  "mistral-embed-2312": {
+    "capabilities": ["embedding_generation"],
+    "options": ["inputModalities"],
+    "optionsAbsent": ["functionDeclarations"],
+    "features": { "text": false, "vision": false, "tools": false, "structured": false, "reasoning": false, "embedding": true, "image": false },
+    "contextLength": 8192
+  },
+  "codestral-embed-2505": {
+    "capabilities": ["embedding_generation"],
+    "options": ["inputModalities"],
+    "optionsAbsent": ["functionDeclarations"],
+    "features": { "text": false, "vision": false, "tools": false, "structured": false, "reasoning": false, "embedding": true, "image": false },
+    "contextLength": 8192
+  },
+  "mistral-ocr-4-1": { "excluded": true },
+  "mistral-moderation-2603": { "excluded": true },
+  "shieldstral-1-0": { "excluded": true },
+  "voxtral-mini-transcribe-2602": { "excluded": true },
+  "voxtral-tts-2603": { "excluded": true }
+}
